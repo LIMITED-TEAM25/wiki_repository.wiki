@@ -1,14 +1,14 @@
 ## 👨‍💻 commit 규칙
 
 ### 양식
-`이모지 작업타입 [#이슈번호] : 제목
+이모지 작업타입 [#이슈번호] : 제목
 - 세부 내용 1 (생략 가능)
 - 세부 내용 2 (생략 가능)
 
 // - 이슈 번호: 기능 추가를 위해 Issue 생성 시 자동 부여된 번호
 // - 제목: 50자 이내 주요 내용
-// - 세부내용: 추가적인 자세한 정보 (생략 가능)`
-
+// - 세부내용: 추가적인 자세한 정보 (생략 가능)
+<br>
 
 작업 타입 | 작업내용
 -- | --
@@ -26,9 +26,11 @@
 🔨script | package.json 변경(npm 설치 등)
 
 ### 예시
-`✨ feat [#3] : review Controller 추가
+✨ feat [#3] : review Controller 추가
 - review 도메인의 API 중 Controller 추가하였습니다.
-- ReviewController.java 파일 수정하였습니다.`
+- ReviewController.java 파일 수정하였습니다.
 
-`✏️ docs-fix [#6] : application.yml 파일 수정
-- application.yml 데이터베이스 url 수정`
+<br>
+
+✏️ docs-fix [#6] : application.yml 파일 수정
+- application.yml 데이터베이스 url 수정
