@@ -1,7 +1,8 @@
-## API 명세서
+https://www.notion.so/teamsparta/API-1ca2dc3ef5148127a94cccba966bdee3
+
+## API 명세서 목록
 ![스크린샷 2025-04-06 오후 11 05 34](https://github.com/user-attachments/assets/4931178f-702a-49da-92c6-3aa2a1f7a16a)
 
-https://www.notion.so/teamsparta/API-1ca2dc3ef5148127a94cccba966bdee3
 
 ![스크린샷 2025-04-06 오후 11 10 38](https://github.com/user-attachments/assets/7bf03b62-a9de-482e-9221-413b16f665fc)
 ![스크린샷 2025-04-06 오후 11 10 51](https://github.com/user-attachments/assets/449221e2-1cc6-4e8c-9bd0-25cd4af9313a)
