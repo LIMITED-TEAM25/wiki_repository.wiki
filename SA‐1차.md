@@ -76,7 +76,10 @@
 <li>상품, 주문</li>
 <li>선착순 상품 구매, 쿠폰, 경매, 체험단</li>
 </ol>
+
+
 <h2>기능 목록 &amp; 업무 분담</h2>
+
 <ul>
 <li>
 <p>인증/인가 서비스 - 조규성</p>
@@ -88,17 +91,137 @@ USER | O  (본인) | O  (본인) | O(본인) | O  (본인)
 
 
 <ul>
+<li>회원 가입
+<ul>
+<li>ROLE : ADMIN, USER</li>
+</ul>
+</li>
+<li>로그인</li>
+<li>로그아웃 + 블랙리스트</li>
+</ul>
+</li>
+</ul>
+<!-- notionvc: 8e3cc46f-406d-43ee-8f39-42dc699f1435 -->
+
+<ul>
+<li>
+<p>사용자 서비스 - 조규성</p>
+
+권한 | 조회 및 검색
+-- | --
+ADMIN | O
+USER | O  (본인)
+
+
+<ul>
+<li>회원 정보 조회
+<ul>
+<li>비밀번호 제외</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<!-- notionvc: f0cffa72-71d5-4a03-9505-37224fdacdb8 -->
+
+
+
+<ul>
+<li>
+<p>주문 서비스 - 엄은진</p>
+
+권한 | 생성 | 수정 | 조회 및 검색
+-- | -- | -- | --
+ADMIN | O | O | O
+USER | O | X | O
+
+
+<ul>
+<li>주문 CRU</li>
+</ul>
+</li>
+</ul>
+<!-- notionvc: ab359093-29b0-477a-854e-f72c16e93b6b -->
+
+
+- 선착순 판매 서비스 - 이소현
+    - 주문 서비스로 메세지 발행
+
+<ul>
+<li>
+<p>상품 관리 서비스 - 이소현</p>
+
+  | 생성 | 수정 | 조회 및 검색
+-- | -- | -- | --
+ADMIN | O | O | O
+USER | X | X | O
+
+
+<ul>
+<li>상품 CRU</li>
+<li>선착순 관리</li>
+</ul>
+</li>
+</ul>
+<!-- notionvc: 71bd1860-b785-4932-ac46-60206b05b9d7 -->
+
+
+<ul>
+<li>
+<p>상품 경매 서비스 - 엄은진</p>
+
+  | 생성 | 수정 | 조회 및 검색
+-- | -- | -- | --
+ADMIN | O | O | O
+USER | X | X | O
+
+
+<ul>
+<li>상품 경매 CRU</li>
+</ul>
+</li>
+</ul>
+<!-- notionvc: ed93182e-6c83-4ead-9233-a0637f1625e4 -->
+
+<ul>
+<li>
+<p>쿠폰 서비스 - 조규성</p>
+
+  | 생성 | 수정 | 조회 및 검색
+-- | -- | -- | --
+ADMIN | O | O | O
+USER | X | X | O
+
+
+<ul>
+<li>쿠폰 CRU</li>
+</ul>
+</li>
+</ul>
+<!-- notionvc: ae97fbe6-9f03-4c8d-8014-0c623eee16c6 -->
+
+<ul>
+<li>
+<p>체험단 서비스 - 안중건</p>
+
+  | 생성 | 수정 | 조회 및 검색
+-- | -- | -- | --
+ADMIN | O | O | O
+USER | X | X | O
+
+
+<ul>
 <li>체험단 CRU</li>
 <li></li>
 </ul>
 </li>
-<li>
-<p>공통 모듈 서비스 - 안중건</p>
-<ul>
-<li>BaseEntity, Exception 처리</li>
 </ul>
-</li>
-</ul>
+<!-- notionvc: 3fd0e7ae-967f-47be-ba3d-60aea84c23c4 -->
+
+- 공통 모듈 서비스 - 안중건
+    - BaseEntity, Exception 처리
+
+
 <h2>핵심 기능 정리</h2>
 <ul>
 <li>
