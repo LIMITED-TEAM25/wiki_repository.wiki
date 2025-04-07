@@ -84,8 +84,46 @@
 -- | -- | -- | -- | --
 ADMIN | O | O | O | O
 USER | O  (본인) | O  (본인) | O(본인) | O  (본인)
+- 회원 가입
+    - ROLE : ADMIN, USER
+- 로그인
+- 로그아웃 + 블랙리스트
+<ul>
+<li>
+<p>사용자 서비스 - 조규성</p>
 
+권한 | 조회 및 검색
+-- | --
+ADMIN | O
+USER | O  (본인)
+- 회원 정보 조회
+    - 비밀번호 제외
+<ul>
+<li>
+<p>주문 서비스 - 엄은진</p>
 
+권한 | 생성 | 수정 | 조회 및 검색
+-- | -- | -- | --
+ADMIN | O | O | O
+USER | O | X | O
+주문 CRU
+
+<ul>
+<li>주문 CRU</li>
+</ul>
+</li>
+</ul>
+<!-- notionvc: 35184b7c-5784-4740-a2c0-2ef2af8d01e6 -->
+<ul>
+<li>회원 정보 조회
+<ul>
+<li>비밀번호 제외</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<!-- notionvc: 88363e8c-85c4-4e3c-be86-02be9f8adfe2 -->
 <ul>
 <li>체험단 CRU</li>
 <li></li>
