@@ -1,4 +1,5 @@
 <h1>SA 1차</h1>
+
 <h2>프로젝트 주제</h2>
 <p>상품 선착순 구매 서비스</p>
 <ul>
@@ -84,24 +85,8 @@
 -- | -- | -- | -- | --
 ADMIN | O | O | O | O
 USER | O  (본인) | O  (본인) | O(본인) | O  (본인)
-- 회원 가입
-    - ROLE : ADMIN, USER
-- 로그인
-- 로그아웃 + 블랙리스트
 
-</li>
-</ul>
-<!-- notionvc: 35184b7c-5784-4740-a2c0-2ef2af8d01e6 -->
-<ul>
-<li>회원 정보 조회
-<ul>
-<li>비밀번호 제외</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-<!-- notionvc: 88363e8c-85c4-4e3c-be86-02be9f8adfe2 -->
+
 <ul>
 <li>체험단 CRU</li>
 <li></li>
@@ -233,4 +218,4 @@ USER | O  (본인) | O  (본인) | O(본인) | O  (본인)
 </ul>
 </li>
 </ul>
-<!-- notionvc: 54727e9f-7abd-4634-ab65-f3c6a32f1ddb -->
+<!-- notionvc: cea14e96-586f-439d-b126-3c3b88356d12 -->
