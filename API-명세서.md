@@ -16,11 +16,6 @@ https://www.notion.so/teamsparta/API-1ca2dc3ef5148127a94cccba966bdee3
 
 
 
-![스크린샷 2025-04-10 오전 1 44 49](https://github.com/user-attachments/assets/4dd4906e-b8c9-4e65-8711-b46179f159b5)
-
-
-
-
 ![스크린샷 2025-04-10 오전 1 47 23](https://github.com/user-attachments/assets/7aea7249-8d6f-40a0-8d08-8d585b11b69e)
 
 
