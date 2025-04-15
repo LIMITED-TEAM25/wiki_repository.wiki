@@ -7,9 +7,12 @@ https://www.notion.so/teamsparta/API-1ca2dc3ef5148127a94cccba966bdee3
 
 ![스크린샷 2025-04-11 오후 1 19 42](https://github.com/user-attachments/assets/2b43e6f0-5c6d-46e8-9eb8-b83e8487d673)
 
-![스크린샷 2025-04-11 오후 1 20 22](https://github.com/user-attachments/assets/f59b1600-a75d-4356-8b5c-853fc491a2c5)
 
-![스크린샷 2025-04-11 오후 1 20 30](https://github.com/user-attachments/assets/9cf1a6fb-940a-4b38-b785-a0bc68ec8312)
+![스크린샷 2025-04-16 오전 1 33 22](https://github.com/user-attachments/assets/b10e1860-2328-4d67-ab0c-e61df8805427)
+
+![스크린샷 2025-04-16 오전 1 33 15](https://github.com/user-attachments/assets/076b9413-f811-439a-9c60-f083a68ccece)
+
+
 
 
 ![스크린샷 2025-04-11 오후 1 20 40](https://github.com/user-attachments/assets/3c1e15cd-c703-46e6-a791-0d5486a48a79)
@@ -27,11 +30,14 @@ https://www.notion.so/teamsparta/API-1ca2dc3ef5148127a94cccba966bdee3
 
 ![스크린샷 2025-04-11 오후 1 22 28](https://github.com/user-attachments/assets/df71e3e9-d974-42bc-ab6e-3eb1a424bbf3)
 
-![스크린샷 2025-04-11 오후 1 22 41](https://github.com/user-attachments/assets/a229ea3b-c389-47b2-8430-e05bbf17b5f0)
+
+![스크린샷 2025-04-16 오전 1 33 51](https://github.com/user-attachments/assets/64b03150-a105-40fa-ba6a-786cda1110d2)
+
+
 
 ![스크린샷 2025-04-11 오후 1 22 51](https://github.com/user-attachments/assets/965d1ab5-500f-421e-91a9-7f08d42a00ab)
 
 ![스크린샷 2025-04-11 오후 1 23 01](https://github.com/user-attachments/assets/67549fe0-224c-4987-9dcc-634ac7036975)
 
-![스크린샷 2025-04-11 오후 1 23 28](https://github.com/user-attachments/assets/21a4adf3-ba66-4e2b-b283-a79e330ed9ab)
 
+![스크린샷 2025-04-16 오전 1 34 03](https://github.com/user-attachments/assets/a6199710-177c-47bb-9b0e-745408caeb12)
